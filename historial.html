@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+<header>
+  <h1>Pong</h1>
+  <nav>
+    <ul id="menu">
+      <li><a href="index.html">Pong</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="historial.html">Partidas</a></li>
+      <li><a href="perfil.html">Perfil</a><img id="profilePicNav"width="40" style="border-radius:20px"></li>
+    </ul>
+  </nav>
+</header>
+<main>
+  <div class="form-container">
+    <h2>Historial de Partidas</h2>
+    <table id="gamesTable">
+      <thead><tr><th>Fecha</th><th>Puntaje</th><th>Estado</th></tr></thead>
+      <tbody id="gamesTableBody"></tbody>
+    </table>
+  </div>
+</main>
+<script type="module" src="js/historial.js"></script>
+</body>
+</html>
